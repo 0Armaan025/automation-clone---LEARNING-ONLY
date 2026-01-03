@@ -1,8 +1,14 @@
+import { cn } from "@/lib/utils";
+import { Button } from "@/components/ui/button";
 const Page = () => {
+
+
   return (
-    <div>
+    <div  >
       Hello World
-    </div>
+
+      <Button variant="destructive"> hi man</Button>
+    </div >
   );
 }
 
